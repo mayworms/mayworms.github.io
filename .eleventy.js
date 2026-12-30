@@ -88,6 +88,11 @@ export default function(eleventyConfig) {
     return DateTime.fromJSDate(dateObj, { zone: 'utc+9' }).toFormat('yyyy LLLL dd');
   });
 
+  // CV PDF code
+  eleventyConfig.addPassthroughCopy({
+  "src/mayworm-W27CV.pdf": "mayworm-W27CV.pdf"
+  });
+
   // BaguetteBox code
   eleventyConfig.addPassthroughCopy({
     "./node_modules/baguettebox.js/dist/baguetteBox.js": "/assets/js/baguetteBox.js",
