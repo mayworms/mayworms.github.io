@@ -5,6 +5,18 @@ title: Publications
 description: Publications
 featured_image: favicon.png
 ---
+<h3>2027</h3>
+<hr>
+<h4>Peer-Reviewed Works</h4>    
+
+<a><b><i>[In Press]</i> Compounding Online Infrastructural Labor: How Transgender Communities Infrastructure Technological Trans Care in Community-Built Online Communities.</b></a>  
+Authors: <b><u>Samuel Mayworm</u></b>, Raksha Hungund, Oliver L. Haimson, and Michaelanne Thomas.  
+Published in: <i>Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI 2027).</i>  
+
+<a><b><i>[In Press]</i> Faces, Feelings, and Feasibility: Designing an Augmented Reality Face Filter for Identity Exploration and Gender Affirmation for Transgender and Gender-Questioning People.</b></a>  
+Authors: Kat Brewster, Emma Leigh Waldron, Lei Zhang, Aloe DeGuia, Mel Monier, <b><u>Samuel Mayworm</u></b>, Hibby Thach, Gaines Blasdel, Chelsea Thompto, V Buckenham, Calvin Liang, Krystina Edwards, Andrés Monroy-Hernández, Oliver L. Haimson.  
+Published in: <i>Proceedings of the 2027 CHI Conference on Human Factors in Computing Systems (CHI 2027).</i>  
+
 <h3>2026</h3>
 <hr>
 <h4>Book Chapters</h4>    
